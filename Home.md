@@ -1,1 +1,1 @@
-Main Goryanin Unit pages
+* [How to use Git?] (https://github.com/aibliznina/goryanin_unit/wiki/How-to-use-Git%3F)
